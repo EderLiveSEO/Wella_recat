@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo Recategorização - Loja Wella</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p>Frete grátis nas compras acima de R$349,99</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="bd75d80d-59f3-47bc-8140-7642b6cd23f6___07b7f8d53221e11203298cdcdccf23e1.svg"
+                    alt="Wella Company">
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="O que você está procurando?">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <div class="login">
+                    <span>Olá! Faça login<br>ou cadastre-se</span>
+                </div>
+                <div class="icons">
+                    <i class="far fa-user"></i>
+                    <i class="far fa-heart"></i>
+                    <div class="cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="navigation">
+        <div class="container">
+            <div class="view-selector">
+                <button id="btn-sugerido" class="active">Sugerido 1</button>
+                <button id="btn-sugerido2">Sugerido 2</button>
+                <button id="btn-sugerido3">Sugerido 3</button>
+            </div>
+            <ul id="main-menu" class="menu-list">
+                <!-- Menu items will be injected by JS -->
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Placeholder -->
+    <main class="hero">
+        <div class="container">
+            <div class="banner-placeholder">
+                <h1>Recategorização Wella</h1>
+                <p>Selecione acima entre "Sugerido 1", "Sugerido 2" e "Sugerido 3" para visualizar as novas árvores de
+                    categorias.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
